@@ -56,8 +56,13 @@ The planned workflow includes:
 
 ## Project Structure
 
+```text
 brain-tumor-segmentation/
 ├── configs/
+├── data/ (excluidos en .gitignore)
+│   └── raw/ 
+│   └── interim/
+│   └── processed/
 ├── notebooks/
 ├── reports/
 │   └── figures/
@@ -65,6 +70,7 @@ brain-tumor-segmentation/
 ├── .gitignore
 ├── README.md
 └── requirements.txt
+```
 
 ## Results
 Results and performance metrics will be added after model training and evaluation.
